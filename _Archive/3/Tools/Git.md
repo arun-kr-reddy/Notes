@@ -8,6 +8,7 @@
 - [Stash](#stash)
 - [Tags](#tags)
 - [History](#history)
+- [Submodules](#submodules)
 - [Worktree](#worktree)
 
 ## Links <!-- omit from toc -->
@@ -144,6 +145,17 @@
   | `git blame -L :foo <file>`     | blame for code inside function `foo`    |
   | `git log --since="2026-03-01"` | filter commits by date                  |
   | `git log -p <file>`            | show file history with raw commit diffs |
+
+## Submodules
+- ㅤ
+  |                                             |                                                  |
+  | ------------------------------------------- | ------------------------------------------------ |
+  | `git submodule add <url> <path>`            | add repo as submodule (tracked in `.gitmodules`) |
+  | `git submodule update --init --recursive`   | init + checkout (nested) submodules              |
+  | `git submodule update --remote --recursive` | pull latest commit for each submodule            |
+  | `git submodule status`                      | show submodule commits & status                  |
+  | `git rm <path>`                             | remove submodule                                 |
+- **NOTE:** `--init` & `--remote` can be combined to init submodules + pull latest remote commits
 
 ## Worktree
 - work on multiple branches simultaneously in separate folders without stashing or re-cloning
