@@ -1,5 +1,8 @@
 # Notes
 
+## Tools
+- [Git](./Git.md)
+
 ## Symbols
 - ㅤ
   |                     |                                 |
